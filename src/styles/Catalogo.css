@@ -1,0 +1,43 @@
+.catalogo-container {
+  padding: 40px;
+}
+
+.titulo {
+  display: inline-block;
+  border: 2px solid black;
+  padding: 10px 20px;
+  margin-bottom: 40px;
+}
+
+/* 🔑 GRID */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+  gap: 30px;
+}
+
+/* TARJETA */
+.producto-card {
+  border: 1px solid black;
+  text-decoration: none;
+  color: black;
+}
+
+.producto-card img {
+  width: 100%;
+  display: block;
+}
+
+.producto-info {
+  padding: 15px;
+  border-top: 1px solid black;
+}
+
+.producto-info h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.producto-info p {
+  font-weight: bold;
+}
