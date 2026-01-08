@@ -49,4 +49,58 @@
   border-radius: 10px;
 
   cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.login-box button:hover:not(:disabled) {
+  opacity: 0.8;
+}
+
+.login-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: #ff4444;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error-message p {
+  margin: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+  width: auto;
+  margin-left: 10px;
+}
+
+.toggle-mode {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.toggle-mode span {
+  color: white;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.toggle-mode span:hover {
+  opacity: 0.8;
 }
